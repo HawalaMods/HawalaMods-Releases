@@ -1,6 +1,6 @@
 # Hawala Mods — Downloads
 
-Official downloads for Hawala Mods apps by Falcon.
+Official downloads for Hawala Mods apps.
 
 - Website: https://hawalamods.com
 - Telegram: https://t.me/hawalamods
